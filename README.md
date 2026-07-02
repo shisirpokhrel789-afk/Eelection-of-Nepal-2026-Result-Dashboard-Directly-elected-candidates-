@@ -1,0 +1,1 @@
+# Eelection-of-Nepal-2026-Result-Dashboard-Directly-elected-candidates-
